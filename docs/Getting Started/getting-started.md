@@ -2,9 +2,7 @@
 title: Welcome to ThinkCreate
 hidden: false
 ---
-<Callout icon="📘" theme="info">
-  **Template:**  Delete this callout and edit this page with your content and links.
-</Callout>
+> 📘 **Template:**  Delete this callout and edit this page with your content and links.
 
 <Cards>
   {/* Edit the props below to customize these components */}
@@ -44,5 +42,7 @@ hidden: false
 
   <Card kind="tile" title="Sync" href="#" icon="fa-duotone fa-code-compare">Connect to a storage provider</Card>
 </Cards>
+
+Some custom stuff
 
 <br />
