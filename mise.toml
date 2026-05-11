@@ -1,0 +1,7 @@
+[env]
+
+[env._]
+path = ["./bin"]
+
+[tasks]
+rspec = { run = "bin/rspec" }
