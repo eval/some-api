@@ -2,7 +2,8 @@ class BlogsController < ApplicationController
   rescue_from ActiveRecord::RecordNotFound, with: :render_not_found
 
   def index
-    render json: serialize_blog(Blog.all)
+    limit = params.fetch(:limit, 10)
+    render json: serialize_blog(Blog.all.limit(limit))
   end
 
   def show
